@@ -1,4 +1,4 @@
-Supported sites and notes:
+Supported search engines and notes:
 
 - [SauceNao](https://saucenao.com/)
   - Best for finding *sauce*, usually artwork.
