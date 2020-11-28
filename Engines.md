@@ -16,6 +16,7 @@ Supported search engines and notes:
 - <img src="http://imgops.com/favicon.ico" width="16" height="16"/> [ImgOps](http://imgops.com/)
   - Multi-service image search
   - **Use case:** Performing multiple image operations
+  - **Restrictions:** Max upload size is 5MB
 - <img src="https://images.google.com/favicon.ico" width="16" height="16"/> [Google Images](https://images.google.com/)
   - General-purpose image search
 - <img src="https://tineye.com/favicon.ico" width="16" height="16"/> [TinEye](https://tineye.com/)
