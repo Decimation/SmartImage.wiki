@@ -7,4 +7,4 @@
                                                      |___/
 ```
 
-Welcome to the SmartImage wiki!
+Welcome to the **SmartImage** wiki!
