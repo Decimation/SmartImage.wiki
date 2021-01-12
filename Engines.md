@@ -1,3 +1,5 @@
+# Engines
+
 Supported search engines and notes:
 
 - <img src="https://saucenao.com/favicon.ico" width="16" height="16"/> [SauceNao](https://saucenao.com/)
@@ -30,12 +32,15 @@ Supported search engines and notes:
 
 ***
 
+# Config Options
+
 Search engine names and configuration:
 
 | Real Name       | Option Name     |
 | --------------- | --------------- |
 | (All)           | `All`           |
 | (None)          | `None`          |
+| (Auto)          | `Auto`          |
 | SauceNao        | `SauceNao`      |
 | ImgOps          | `ImgOps`        |
 | Google Images   | `GoogleImages`  |
@@ -45,3 +50,5 @@ Search engine names and configuration:
 | Karma Decay     | `KarmaDecay`    |
 | Yandex          | `Yandex`        |
 | Bing            | `Bing`          |
+
+**Note:** `None` and `Auto` can only be used with priority engine options. They cannot be used for the main search engine options.
