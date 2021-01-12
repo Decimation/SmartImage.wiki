@@ -51,4 +51,18 @@ Search engine names and configuration:
 | Yandex          | `Yandex`        |
 | Bing            | `Bing`          |
 
-**Note:** `None` and `Auto` can only be used with priority engine options. They cannot be used for the main search engine options.
+Special options:
+ - `All`: Use all available engines
+ - `None`: Use no engines<sup>*</sup>
+ - `Auto`: Use the best engine result<sup>*</sup>
+
+<sup>*</sup> This option can only be used with priority engine options. They cannot be used for the main search engine options.
+
+## Search Engines
+
+These options are the engines used to perform searches.
+
+## Priority Search Engines
+
+These options are the engines whose results will be opened in your browser. If `Auto` is used, the best result is opened. If `None` is used,
+no results will be opened in the browser.
