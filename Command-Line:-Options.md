@@ -10,7 +10,7 @@ Sets the search engines to use when searching, delimited by commas. See the abov
 
 Sets the priority search engines, delimited by commands. See the above list for possible arguments. Priority search engines are engines whose results will be automatically opened in your browser when searching is complete. For example, if you designate `SauceNao` as a priority engine, then results returned by `SauceNao` will be automatically opened in your browser. 
 
-*Default: `SauceNao`*
+*Default: `Auto`*
 
 ***
 
