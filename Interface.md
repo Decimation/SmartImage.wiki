@@ -1,4 +1,6 @@
-### Interface
+# Interface
+
+## Results
 
 <!--<img src="https://github.com/Decimation/SmartImage/raw/master/Example search results.png" width="492" height="421">-->
 
