@@ -29,7 +29,7 @@ Supported search engines and notes:
   - **Disclaimer:** Russian
 - <img src="https://www.bing.com/favicon.ico" width="16" height="16"/> [Bing](https://www.bing.com/images/)
   - General-purpose image search
-- [Tidder](http://tidder.xyz/)
+- <img src="http://tidder.xyz/favicon.ico" width="16" height="16"/> [Tidder](http://tidder.xyz/)
   - Reddit image search
   - Generally better than *Karma Decay*
 
