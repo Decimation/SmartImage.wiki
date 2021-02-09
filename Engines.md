@@ -29,6 +29,9 @@ Supported search engines and notes:
   - **Disclaimer:** Russian
 - <img src="https://www.bing.com/favicon.ico" width="16" height="16"/> [Bing](https://www.bing.com/images/)
   - General-purpose image search
+- [Tidder](http://tidder.xyz/)
+  - Reddit image search
+  - Generally better than *Karma Decay*
 
 ***
 
@@ -50,6 +53,7 @@ Search engine names and configuration:
 | Karma Decay     | `KarmaDecay`    |
 | Yandex          | `Yandex`        |
 | Bing            | `Bing`          |
+| Tidder          | `Tidder`        |
 
 Special options:
  - `All`: Use all available engines
