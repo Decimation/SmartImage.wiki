@@ -32,6 +32,10 @@ Supported search engines and notes:
 - <img src="http://tidder.xyz/favicon.ico" width="16" height="16"/> [Tidder](http://tidder.xyz/)
   - Reddit image search
   - Generally better than *Karma Decay*
+- <img src="https://ascii2d.net/favicon.ico" width="16" height="16"/> [Ascii2D](https://ascii2d.net/)
+  - Multi-service image search
+  - Similar to *SauceNao* and *IQDB*
+  - **Use case:** Finding sauce, usually artwork
 
 ***
 
@@ -54,6 +58,7 @@ Search engine names and configuration:
 | Yandex          | `Yandex`        |
 | Bing            | `Bing`          |
 | Tidder          | `Tidder`        |
+| Ascii2D         | `Ascii2D`       |
 
 Special options:
  - `All`: Use all available engines
