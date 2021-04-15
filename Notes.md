@@ -6,6 +6,8 @@
 
 ## See also
 
+- [Softpedia review](https://www.softpedia.com/get/Multimedia/Graphic/Graphic-Others/SmartImage.shtml)
+
 **SmartImage** was inspired by:
 - [SauceNao-Windows](https://github.com/RoxasShadow/SauceNao-Windows)
 - [SharpNao](https://github.com/Lazrius/SharpNao)
