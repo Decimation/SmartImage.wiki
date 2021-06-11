@@ -6,11 +6,6 @@
 
 Once the search is complete, the UI shows extensive information about the search results.
 
-**Engine header:**
- - The number of extended results will be shown in parentheses
- - If the result was filtered, `-` will be displayed
- - If the engine is a priority engine, `*` will be displayed
-
 **Result info:**
 - **Result**: Most accurate and specific result URL
 - **Raw**: Undifferentiated result URL
@@ -27,6 +22,6 @@ Once the search is complete, the UI shows extensive information about the search
 ## Interaction
 
 - Press the result number to open the **Result** URL in your browser.
-  - Hold down **Ctrl** to download the result. Ensure **Result** points to an image (direct link), otherwise you will download raw page data.
+  - Hold down **Ctrl** to search for a direct image link.
   - Hold down **Alt** to show more info and results. Certain engines will return multiple results; those can be viewed using this option.
-  - Hold down `Ctrl` and `Alt` to open the **Raw** URL in your browser. This is useful if you want to view the original search page yourself.
+  - Hold down `Ctrl` and `Alt` to download the image.
