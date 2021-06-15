@@ -48,6 +48,7 @@ Search engine names and configuration:
 | (All)           | `All`           |
 | (None)          | `None`          |
 | (Auto)          | `Auto`          |
+| (Artwork)       | `Artwork`       |
 | SauceNao        | `SauceNao`      |
 | ImgOps          | `ImgOps`        |
 | Google Images   | `GoogleImages`  |
@@ -62,10 +63,11 @@ Search engine names and configuration:
 
 Special options:
  - `All`: Use all available engines
- - `None`: Use no engines<sup>*</sup>
- - `Auto`: Use the best engine result<sup>*</sup>
+ - `None`: Use no engines<sup>1</sup>
+ - `Auto`: Use the best engine result<sup>1</sup>
+ - `Artwork`: The engines *SauceNao*, *IQDB*, *Ascii2D*
 
-<sup>*</sup> This option can only be used with priority engine options. They cannot be used for the main search engine options.
+<sup>1</sup> This option can only be used with priority engine options. They cannot be used for the main search engine options.
 
 ## Search Engines
 
