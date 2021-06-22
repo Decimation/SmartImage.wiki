@@ -17,6 +17,8 @@ Once the search is complete, the UI shows extensive information about the search
 - **Characters**: Character(s) in the image<sup>1</sup>
 - **Source**: Image source<sup>1</sup>
 - **Resolution**: Image resolution
+- **Detail score**: Number of detail fields
+- **Other image results**: Other results
 
 <sup>1</sup> This metadata is usually only for anime or related image results (i.e. *SauceNao*, *IQDB*, *TraceMoe*, etc.)
 
