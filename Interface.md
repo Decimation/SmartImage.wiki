@@ -2,11 +2,15 @@
 
 ## Results
 
-<!--<img src="https://github.com/Decimation/SmartImage/raw/master/Example search results.png" width="492" height="421">-->
+### Result
 
 Once the search is complete, the UI shows extensive information about the search results.
 
-### Result
+<img align="left" src="https://github.com/Decimation/SmartImage/raw/master/Examples/Example%20search%20results.png" width=591.5 height=391.5>
+
+<p style="text-align: right;">
+
+
 - **Result**: Most accurate and specific result URL
 - **Raw**: Undifferentiated result URL
 - **Direct**: Direct image URL
@@ -20,8 +24,10 @@ Once the search is complete, the UI shows extensive information about the search
 - **Detail score**: Number of detail fields
 - **Other image results**: Other results
 
-<sup>1</sup> This metadata is usually only for anime or related image results (i.e. *SauceNao*, *IQDB*, *TraceMoe*, etc.)
+</p>
 
+
+<sup>1</sup> This metadata is usually only for anime or related image results (i.e. *SauceNao*, *IQDB*, *TraceMoe*, etc.)
 
 ## Interaction
 
