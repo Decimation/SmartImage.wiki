@@ -37,10 +37,13 @@ Once the search is complete, the UI shows extensive information about the search
 
 - Press the option character on the keyboard to open it (i.e., press **0** to open **[0]** or **A** to open **[A]**).
 - Press `Escape` to return to the previous interface.
+- Press `F1` to show filtered results.
+- Press `F5` to refresh the console buffer.
 
 ### Results
 
 - Press the result character to open the **Result** URL in your browser.
   - Hold down `Ctrl` to search for a direct image link.
   - Hold down `Alt` to show more info and results. Certain engines will return multiple results; those can be viewed using this option.
+  - Hold down `Shift` to open the raw URL.
   - Hold down `Ctrl` and `Alt` to download the image.
