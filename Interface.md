@@ -1,5 +1,34 @@
 # Interface
 
+## Main menu
+
+<img align="right" src="https://github.com/Decimation/SmartImage/raw/master/Examples/Main%20menu.png" width=601 height=316>
+
+<p style="text-align: left;">
+
+
+- **Run**: Runs a search
+- **Engines**: Configures engines
+- **Priority engines**: Configures priority engines
+- **Filter**: Toggles filtering
+- **Notification**: Toggles toast notification
+- **Notification image**: Toggles toast notification image
+- **Context menu**: Toggles context menu integration
+- **Config**: Displays current configuration
+- **Info**: Displays program info
+- **Update**: Checks and installs new versions
+- **Help**: Opens help
+
+
+<!-- todo
+-->
+
+
+
+</p>
+
+<br /><br />
+
 ## Results
 
 ### Result
@@ -9,9 +38,7 @@ Once the search is complete, the UI shows extensive information about the search
 
 <img align="right" src="https://github.com/Decimation/SmartImage/raw/master/Examples/Example%20search%20results.png" width=591.5 height=391.5>
 
-
 <p style="text-align: left;">
-
 
 - **Result**: Most accurate and specific result URL
 - **Raw**: Undifferentiated result URL
