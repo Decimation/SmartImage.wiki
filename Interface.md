@@ -6,9 +6,11 @@
 
 Once the search is complete, the UI shows extensive information about the search results.
 
-<img align="left" src="https://github.com/Decimation/SmartImage/raw/master/Examples/Example%20search%20results.png" width=591.5 height=391.5>
 
-<p style="text-align: right;">
+<img align="right" src="https://github.com/Decimation/SmartImage/raw/master/Examples/Example%20search%20results.png" width=591.5 height=391.5>
+
+
+<p style="text-align: left;">
 
 
 - **Result**: Most accurate and specific result URL
