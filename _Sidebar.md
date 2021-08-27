@@ -1,7 +1,0 @@
-* [Home](https://github.com/Decimation/SmartImage/wiki)
-* [Engines](https://github.com/Decimation/SmartImage/wiki/Engines)
-* [Interface](https://github.com/Decimation/SmartImage/wiki/Interface)
-* [Configuration](https://github.com/Decimation/SmartImage/wiki/Configuration)
-* [Command Line](https://github.com/Decimation/SmartImage/wiki/Command-Line)
-* [Usage](https://github.com/Decimation/SmartImage/wiki/Usage)
-* [Notes](https://github.com/Decimation/SmartImage/wiki/Notes)
