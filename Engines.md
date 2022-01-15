@@ -1,5 +1,3 @@
-# Engines
-
 Supported search engines and notes:
 
 - <img src="https://saucenao.com/favicon.ico" width="16" height="16"/> [SauceNao](https://saucenao.com/)
