@@ -1,6 +1,8 @@
 # Main Menu
 
-<img align="right" src="https://user-images.githubusercontent.com/4624891/199101385-f407d07b-a121-48dc-affa-0d3688197564.png">
+<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu.png" width=743.2 height=361.6>
+
+<!--<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu%20clipboard.png" width=743.2 height=361.6>-->
 
 <p style="text-align: left;">
 
@@ -19,9 +21,24 @@
 
 # Configuration
 
-<img align="right" src="https://user-images.githubusercontent.com/4624891/199102777-0eec4d12-d6b1-41aa-bcf4-7aff0006421c.png">
+<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Config.png" width=802.4 height=421.6>
 
 <p style="text-align: left;">
 
 
 </p>
+
+- 
+
+<br /><br />
+
+# Results
+
+<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Results 1.png" width=853.6 height=507.2>
+
+<p style="text-align: left;">
+
+-
+
+</p>
+
