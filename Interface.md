@@ -1,3 +1,5 @@
+<div>
+
 # Main Menu
 
 <img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu.png" width=619.3 height=301.3>
@@ -26,7 +28,10 @@
 
 </p>
 
-<br /><br />
+</div>
+
+
+<div>
 
 # Configuration
 
@@ -36,9 +41,23 @@
 
 - Click the `Config` label to open the folder containing the configuration file.
 
+
+
 </p>
 
 <br /><br />
+
+</div>
+
+<br /><br />
+
+<br /><br />
+
+<br /><br />
+
+<br /><br />
+
+<div>
 
 # Results
 
@@ -49,3 +68,4 @@
 -
 
 </p>
+</div>
