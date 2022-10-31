@@ -19,6 +19,8 @@
 
 <br /><br />
 
+
+
 # Configuration
 
 <img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Config.png" width=802.4 height=421.6>
@@ -26,9 +28,9 @@
 <p style="text-align: left;">
 
 
-</p>
-
 - 
+
+</p>
 
 <br /><br />
 
@@ -41,4 +43,3 @@
 -
 
 </p>
-
