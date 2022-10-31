@@ -6,7 +6,7 @@
 
 <!--<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu%20clipboard.png" width=743.2 height=361.6>-->
 
-<p style="text-align: left;">
+<p style="align: left;">
 
 
 | Element | Description |
