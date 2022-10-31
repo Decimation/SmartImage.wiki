@@ -1,4 +1,4 @@
-# Configuration (Legacy)
+# Configuration
 
 ## Search Engines
 
