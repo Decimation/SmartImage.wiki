@@ -17,6 +17,9 @@
 | **Config** | Opens the configuration dialog. |
 | **About** | Opens a dialog showing information about the program. |
 
+
+
+
 <!-- todo
 -->
 
