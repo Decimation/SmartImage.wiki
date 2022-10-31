@@ -31,29 +31,22 @@
 </div>
 
 
-<div>
 
 # Configuration
 
-<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Config.png" width=802.4 height=421.6>
+<div>
 
-<p style="text-align: left;">
+<img align="middle" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Config.png" />
+
+<p>
 
 - Click the `Config` label to open the folder containing the configuration file.
 
 
-
 </p>
 
-<br /><br />
 
 </div>
-
-<br /><br />
-
-<br /><br />
-
-<br /><br />
 
 <br /><br />
 
@@ -61,7 +54,7 @@
 
 # Results
 
-<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Results%201.png" width=853.6 height=507.2>
+<img align="middle" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Results%201.png" />
 
 <p style="text-align: left;">
 
