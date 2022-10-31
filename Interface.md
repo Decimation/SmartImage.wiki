@@ -36,7 +36,7 @@
 
 # Results
 
-<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Results 1.png" width=853.6 height=507.2>
+<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Results%201.png" width=853.6 height=507.2>
 
 <p style="text-align: left;">
 
