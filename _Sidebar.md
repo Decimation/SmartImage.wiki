@@ -1,3 +1,4 @@
+### [Home](https://github.com/Decimation/SmartImage/wiki)
 ### [Interface](https://github.com/Decimation/SmartImage/wiki/Interface)
 - [Main Menu](https://github.com/Decimation/SmartImage/wiki/Interface#main-menu)
 
