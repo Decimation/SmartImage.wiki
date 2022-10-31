@@ -9,8 +9,6 @@
 - 
 
 
-
-
 <!-- todo
 -->
 
@@ -18,8 +16,6 @@
 </p>
 
 <br /><br />
-
-
 
 # Configuration
 
