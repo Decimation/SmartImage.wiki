@@ -16,7 +16,7 @@
 | **Clear** | Clears the input field and search query data. |
 | **Restart** | Clears all search results and returns the program to<br /> its original state (in order to perform a new search). |
 | **Cancel** | Cancels current search operations. Partial results<br /> can still be used like normal. |
-| **Config** | Opens the configuration dialog. |
+| **Config** | Opens the [configuration dialog](#Configuration). |
 | **About** | Opens a dialog showing information about the program. |
 
 
