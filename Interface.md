@@ -2,12 +2,11 @@
 
 # Main Menu
 
-<img align="middle" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu.png" width=619.3 height=301.3 />
+<img src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu.png" />
 
 <!--<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu%20clipboard.png" width=743.2 height=361.6>-->
 
 <p style="align: left;">
-
 
 | Element | Description |
 | --- | --- |
@@ -18,7 +17,6 @@
 | **Cancel** | Cancels current search operations. Partial results<br /> can still be used like normal. |
 | **Config** | Opens the [configuration dialog](#Configuration). |
 | **About** | Opens a dialog showing information about the program. |
-
 
 
 
@@ -36,11 +34,16 @@
 
 <div>
 
-<img align="middle" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Config.png" />
+<img src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Config.png" />
 
 <p>
 
 - Click the `Config` label to open the folder containing the configuration file.
+- **Search engines** are engines to use when searching.
+- **Priority engines** are engines whose best result is opened in the browser.
+- **On top** toggles keeping the window focused (on-top) of other windows.
+- **Context menu** toggles context menu integration (right-click dialog).
+- Press *Space* to save configuration.
 
 
 </p>
@@ -54,11 +57,12 @@
 
 # Results
 
-<img align="middle" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Results%201.png" />
+<img src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Results%202.png" />
 
 <p style="text-align: left;">
 
--
+- Results are shown in a table.
+- Click the values in the *Url* column to open in a browser.
 
 </p>
 </div>
