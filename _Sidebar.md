@@ -3,7 +3,8 @@
 - [Main Menu](https://github.com/Decimation/SmartImage/wiki/Interface#main-menu)
 - [Configuration](https://github.com/Decimation/SmartImage/wiki/Interface#configuration)
 - [Results](https://github.com/Decimation/SmartImage/wiki/Interface#results)
-
+### [Usage](https://github.com/Decimation/SmartImage/wiki/Usage)
+- [Input](https://github.com/Decimation/SmartImage/wiki/Usage#Input)
 
 ### [Legacy](https://github.com/Decimation/SmartImage/wiki/Home-(Legacy))<sup>1</sup>
 - [Command Line](https://github.com/Decimation/SmartImage/wiki/Command-Line-(Legacy))
