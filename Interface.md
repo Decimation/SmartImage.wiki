@@ -2,7 +2,7 @@
 
 # Main Menu
 
-<img src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu.png" />
+![](https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu.png)
 
 <!--<img align="right" src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Main%20menu%20clipboard.png" width=743.2 height=361.6>-->
 
@@ -34,7 +34,7 @@
 
 <div>
 
-<img src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Config.png" />
+![](https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Config.png)
 
 <p>
 
@@ -57,7 +57,7 @@
 
 # Results
 
-<img src="https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Results%202.png" />
+![](https://raw.githubusercontent.com/Decimation/SmartImage/v3/Examples/Results%202.png)
 
 <p style="text-align: left;">
 
