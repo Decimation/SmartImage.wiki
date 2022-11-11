@@ -1,4 +1,4 @@
-# Usage
+# Input
 
 **SmartImage** can be used in a variety of ways.
 - Input text field in the main menu
@@ -7,9 +7,9 @@
 - Context menu
 - Command line
 
-# Input
+# Queries
 
-The value given as input is referred to hereafter as _search query_ or _query_.
+The value given as [input](#Input) is referred to hereafter as _search query_ or _query_.
 
 * Search queries may be either a _file_ or _URI_.
 * All queries must be a recognized image type.
