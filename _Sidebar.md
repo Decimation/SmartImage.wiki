@@ -1,11 +1,11 @@
-### [Home](https://github.com/Decimation/SmartImage/wiki)
-### [Interface](https://github.com/Decimation/SmartImage/wiki/Interface)
+## [Home](https://github.com/Decimation/SmartImage/wiki)
+## [Interface](https://github.com/Decimation/SmartImage/wiki/Interface)
 - [Main Menu](https://github.com/Decimation/SmartImage/wiki/Interface#main-menu)
 - [Configuration](https://github.com/Decimation/SmartImage/wiki/Interface#configuration)
 - [Results](https://github.com/Decimation/SmartImage/wiki/Interface#results)
-### [Usage](https://github.com/Decimation/SmartImage/wiki/Usage)
+## [Usage](https://github.com/Decimation/SmartImage/wiki/Usage)
 - [Input](https://github.com/Decimation/SmartImage/wiki/Usage#Input)
-### [Engines](https://github.com/Decimation/SmartImage/wiki/Engines)
+## [Engines](https://github.com/Decimation/SmartImage/wiki/Engines)
 
 
 ***
