@@ -4,8 +4,11 @@
 - Input text field in the main menu
   - Copy/paste text
   - Clipboard detection: copying an _image_ or _URI_ outside of the program will automatically populate the input field
+  - Use the *Browse* button to open the file picker dialog
 - Context menu
+  - Use the *Config* button to open the configuration dialog to toggle context menu integration
 - Command line
+  - Use the `-i` parameter to specify input
 
 # Queries
 
