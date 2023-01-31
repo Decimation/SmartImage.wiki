@@ -8,7 +8,7 @@
 - Context menu
   - Use the *Config* button to open the [configuration dialog](https://github.com/Decimation/SmartImage/wiki/Interface#configuration) to toggle context menu integration
 - Command line
-  - Use the `-i` parameter to specify input
+  - Use the `--i` parameter to specify input
 
 # Queries
 
