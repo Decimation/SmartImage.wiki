@@ -53,6 +53,7 @@
 | **Silent** | Suppress hint sound upon search completion |
 | **Auto search** | Automatically starts search when a valid query is detected |
 | **Open raw** | Opens the **(Raw)** priority engine results |
+| **Clipboard detection** | Populate input with detected file(s) or links in the clipboard. |
 | **Eh Username** | E-Hentai account username¹ |
 | **Eh Password** | E-Hentai account password¹ |
 
