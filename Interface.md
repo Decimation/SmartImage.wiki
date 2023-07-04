@@ -8,7 +8,7 @@
 
 <p style="align: left;">
 
-| Element | Description |
+| ***Element** | **Description** |
 | --- | --- |
 | **Input** | Input field for the search query. Copy/paste, drag-and-drop, <br /> and other related text manipulation functions are supported. <br />Input status indicator is to the right of the input field. |
 | **Run** | Starts the search using the query in the input field. |
@@ -16,8 +16,12 @@
 | **Restart** | Clears all search results and returns the program to<br /> its original state (in order to perform a new search). |
 | **Cancel** | Cancels current search operations. Partial results<br /> can still be used like normal. |
 | **Config** | Opens the [configuration dialog](#Configuration). |
-| **About** | Opens a dialog showing information about the program. |
-
+| **`-`** | Checkbox to toggle the queue. |
+| **Queue** | Opens the queue dialog. |
+| **Next** | Dequeues the top query from the queue for searching. |
+| **Browse** | Opens the file picker dialog. |
+| **About** | Opens a dialog showing general information about the program. |
+| **Info** | Opens a dialog showing debug information about the program. |
 
 
 <!-- todo
@@ -38,13 +42,32 @@
 
 <p>
 
+
+
+| **Setting** | **Description** |
+| --- | --- |
+| **Search engines** | Engines to use when searching. |
+| **Priority engines** | Engines whose results are opened in the browser. |
+| **On top** | Keeps the window focused (on-top) of other windows. |
+| **Context menu** | Context menu integration |
+| **Silent** | Suppress hint sound upon search completion |
+| **Auto search** | Automatically starts search when a valid query is detected |
+| **Open raw** | Opens the **(Raw)** priority engine results |
+| **Eh Username** | E-Hentai account username¹ |
+| **Eh Password** | E-Hentai account password¹ |
+
+<p>
+
 - Click the `Config` label to open the folder containing the configuration file.
-- **Search engines** are engines to use when searching.
-- **Priority engines** are engines whose best result is opened in the browser.
-- **On top** toggles keeping the window focused (on-top) of other windows.
-- **Context menu** toggles context menu integration (right-click dialog).
 - Press *Space* to save configuration.
 
+</p>
+
+<p>
+
+¹ Using an _E-Hentai_ account is required; when successfully logged in, results are retrieved from _Ex-Hentai_.
+
+</p>
 
 </p>
 
