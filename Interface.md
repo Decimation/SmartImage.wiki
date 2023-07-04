@@ -8,7 +8,7 @@
 
 <p style="align: left;">
 
-| ***Element** | **Description** |
+| **Element** | **Description** |
 | --- | --- |
 | **Input** | Input field for the search query. Copy/paste, drag-and-drop, <br /> and other related text manipulation functions are supported. <br />Input status indicator is to the right of the input field. |
 | **Run** | Starts the search using the query in the input field. |
