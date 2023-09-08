@@ -1,7 +1,6 @@
 ## [Home](https://github.com/Decimation/SmartImage/wiki)
 
-## [Legacy](https://github.com/Decimation/SmartImage/wiki/Home-(Legacy2))<sup>2</sup>
-- [Home](https://github.com/Decimation/SmartImage/wiki)
+## Legacy<sup>2</sup>
 - [Interface](https://github.com/Decimation/SmartImage/wiki/Interface)
   - [Main Menu](https://github.com/Decimation/SmartImage/wiki/Interface#main-menu)
   - [Configuration](https://github.com/Decimation/SmartImage/wiki/Interface#configuration)
