@@ -1,3 +1,5 @@
+## [Home](https://github.com/Decimation/SmartImage/wiki)
+
 ## [Legacy](https://github.com/Decimation/SmartImage/wiki/Home-(Legacy2))<sup>2</sup>
 - [Home](https://github.com/Decimation/SmartImage/wiki)
 - [Interface](https://github.com/Decimation/SmartImage/wiki/Interface)
