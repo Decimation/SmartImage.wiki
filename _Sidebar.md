@@ -1,4 +1,9 @@
 ## [Home](https://github.com/Decimation/SmartImage/wiki)
+- [Engines](https://github.com/Decimation/SmartImage/wiki/Engines)
+- Miscellaneous
+  - [Reviews](https://github.com/Decimation/SmartImage/wiki/Reviews)
+
+***
 
 ## Legacy<sup>2</sup>
 - [Interface](https://github.com/Decimation/SmartImage/wiki/Interface)
@@ -7,9 +12,7 @@
   - [Results](https://github.com/Decimation/SmartImage/wiki/Interface#results)
 - [Usage](https://github.com/Decimation/SmartImage/wiki/Usage)
   - [Input](https://github.com/Decimation/SmartImage/wiki/Usage#Input)
-- [Engines](https://github.com/Decimation/SmartImage/wiki/Engines)
-- Miscellaneous
-  - [Reviews](https://github.com/Decimation/SmartImage/wiki/Reviews)
+
 
 ***
 
