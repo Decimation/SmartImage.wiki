@@ -5,18 +5,18 @@
 
 ***
 
-## Legacy<sup>2</sup>
-- [Interface](https://github.com/Decimation/SmartImage/wiki/Interface)
-  - [Main Menu](https://github.com/Decimation/SmartImage/wiki/Interface#main-menu)
-  - [Configuration](https://github.com/Decimation/SmartImage/wiki/Interface#configuration)
-  - [Results](https://github.com/Decimation/SmartImage/wiki/Interface#results)
-- [Usage](https://github.com/Decimation/SmartImage/wiki/Usage)
-  - [Input](https://github.com/Decimation/SmartImage/wiki/Usage#Input)
+## Legacy²
+- [Interface](https://github.com/Decimation/SmartImage/wiki/Interface²)
+  - [Main Menu](https://github.com/Decimation/SmartImage/wiki/Interface²#main-menu)
+  - [Configuration](https://github.com/Decimation/SmartImage/wiki/Interface²#configuration)
+  - [Results](https://github.com/Decimation/SmartImage/wiki/Interface²#results)
+- [Usage](https://github.com/Decimation/SmartImage/wiki/Usage²)
+  - [Input](https://github.com/Decimation/SmartImage/wiki/Usage²#Input)
 
 
 ***
 
-## [Legacy](https://github.com/Decimation/SmartImage/wiki/Home-(Legacy))<sup>1</sup>
+## [Legacy](https://github.com/Decimation/SmartImage/wiki/Home-(Legacy))¹
 - [Command Line](https://github.com/Decimation/SmartImage/wiki/Command-Line-(Legacy))
 - [Configuration](https://github.com/Decimation/SmartImage/wiki/Configuration-(Legacy))
 - [Interface](https://github.com/Decimation/SmartImage/wiki/Interface-(Legacy))
