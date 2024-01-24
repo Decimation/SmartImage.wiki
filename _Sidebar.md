@@ -6,12 +6,12 @@
 ***
 
 ## Legacy²
-- [Interface](https://github.com/Decimation/SmartImage/wiki/Interface²)
-  - [Main Menu](https://github.com/Decimation/SmartImage/wiki/Interface²#main-menu)
-  - [Configuration](https://github.com/Decimation/SmartImage/wiki/Interface²#configuration)
-  - [Results](https://github.com/Decimation/SmartImage/wiki/Interface²#results)
-- [Usage](https://github.com/Decimation/SmartImage/wiki/Usage²)
-  - [Input](https://github.com/Decimation/SmartImage/wiki/Usage²#Input)
+- [Interface](https://github.com/Decimation/SmartImage/wiki/Interface-(Legacy²))
+  - [Main Menu](https://github.com/Decimation/SmartImage/wiki/Interface-(Legacy²)#main-menu)
+  - [Configuration](https://github.com/Decimation/SmartImage/wiki/Interface-(Legacy²)#configuration)
+  - [Results](https://github.com/Decimation/SmartImage/wiki/Interface-(Legacy²)#results)
+- [Usage](https://github.com/Decimation/SmartImage/wiki/Usage-(Legacy²))
+  - [Input](https://github.com/Decimation/SmartImage/wiki/Usage-(Legacy²)#Input)
 
 
 ***
