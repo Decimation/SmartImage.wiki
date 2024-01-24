@@ -25,7 +25,7 @@
 
 ![](https://github.com/Decimation/SmartImage/blob/v3/Examples/Results%201.png?raw=true)
 
-# Config
+# Configuration
 
 ![](https://github.com/Decimation/SmartImage/blob/v3/Examples/Config.png?raw=true)
 
