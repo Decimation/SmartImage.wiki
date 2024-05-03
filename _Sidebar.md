@@ -16,7 +16,6 @@
 ## Other
 - Miscellaneous
   - [Reviews](https://github.com/Decimation/SmartImage/wiki/Reviews)
-
-### Legacy²
-- [Interface](https://github.com/Decimation/SmartImage/wiki/Interface-(Legacy²))
-- [Usage](https://github.com/Decimation/SmartImage/wiki/Usage-(Legacy²))
+- Legacy²
+  - [Interface](https://github.com/Decimation/SmartImage/wiki/Interface-(Legacy²))
+  - [Usage](https://github.com/Decimation/SmartImage/wiki/Usage-(Legacy²))
