@@ -12,6 +12,8 @@
   - [Integration](https://github.com/Decimation/SmartImage/wiki/(GUI)-Usage#integration)
 
 ## Rdx
+- [Usage](https://github.com/Decimation/SmartImage/wiki/(Rdx)-Usage)
+  -  [Integration](https://github.com/Decimation/SmartImage/wiki/(Rdx)-Usage#integration)
 
 ***
 
