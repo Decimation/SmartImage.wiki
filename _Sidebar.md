@@ -8,6 +8,8 @@
   - [Main Menu](https://github.com/Decimation/SmartImage/wiki/Usage#main-menu)
   - [Results](https://github.com/Decimation/SmartImage/wiki/Usage#results)
   - [Configuration](https://github.com/Decimation/SmartImage/wiki/Usage#configuration)
+  - [Command-Line](https://github.com/Decimation/SmartImage/wiki/Usage#command-line)
+  - [Integration](https://github.com/Decimation/SmartImage/wiki/Usage#integration)
 
 ## Rdx
 
