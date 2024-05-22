@@ -25,28 +25,6 @@
 Input can either be a direct image URI or a file path. Standard input piping is also supported, in which case 
 the input can either be a file path or binary image data.
 
-# Examples
-
-1. Search by direct image URI, write results to `output.csv`
-
-`./SmartImage "https://i.redd.it/xixxli0axz7b1.jpg" -o output.csv`
-
-2. *(Linux)* Store file path in shell variable `cx1` which is piped to **SmartImage**; reads cookies, priority engines is set to
-`Auto`, search engines are `Artwork` and `Yandex`.
-
-```bash
-cx1="/home/neorenegade/1654086015521.png"
-neorenegade@localhost:/mnt/c/Users/Deci/$ echo -nE $cx1 | ./SmartImage --read-cookies -p Auto -e Artwork,Yandex
-```
-
-3. *(Windows)* Read image bytes into variable `$cx2` which is piped to **SmartImage**; reads cookies, priority engines is set to
-`Auto`, search engines are `Artwork` and `Yandex`.
-
-```pwsh
-$cx2=[System.IO.File]::ReadAllBytes($(Resolve-Path "..\..\Pictures\Art\Atago_final_1-3.png"))
-$cx2|.\SmartImage.exe --read-cookies -p Auto -e Artwork,Yandex
-```
-
 # Integration
 
 ## Context menu
@@ -68,6 +46,28 @@ Root permission is required for writing to `/usr/share/applications`.
 ## ShareX
 
 **SmartImage.Rdx** is compatible with **ShareX** actions.
+
+# Examples
+
+1. Search by direct image URI, write results to `output.csv`
+
+`./SmartImage "https://i.redd.it/xixxli0axz7b1.jpg" -o output.csv`
+
+2. *(Linux)* Store file path in shell variable `cx1` which is piped to **SmartImage**; reads cookies, priority engines is set to
+`Auto`, search engines are `Artwork` and `Yandex`.
+
+```bash
+cx1="/home/neorenegade/1654086015521.png"
+neorenegade@localhost:/mnt/c/Users/Deci/$ echo -nE $cx1 | ./SmartImage --read-cookies -p Auto -e Artwork,Yandex
+```
+
+3. *(Windows)* Read image bytes into variable `$cx2` which is piped to **SmartImage**; reads cookies, priority engines is set to
+`Auto`, search engines are `Artwork` and `Yandex`.
+
+```pwsh
+$cx2=[System.IO.File]::ReadAllBytes($(Resolve-Path "..\..\Pictures\Art\Atago_final_1-3.png"))
+$cx2|.\SmartImage.exe --read-cookies -p Auto -e Artwork,Yandex
+```
 
 ### About
 
