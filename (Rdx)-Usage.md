@@ -1,6 +1,6 @@
 # Usage
 
-![](https://github.com/Decimation/SmartImage/blob/v3/Examples/Rdx%20help.png)
+![](https://github.com/Decimation/SmartImage/blob/v4/Examples/Rdx%20help.png)
 
 **SmartImage.Rdx** is the cross-platform command-line form of **SmartImage**.
 
@@ -19,6 +19,8 @@
 | `-x`, `--command-exe` | `<path>` | Command/executable to invoke upon completion |
 | `-c`, `--command-args` | `<args>` | Arguments to pass to command |
 | `--keep-open` | | Ask confirmation before exiting |
+| `--flaresolverr` | | Use _FlareSolverr_ |
+| `--flaresolverr-api` | | _FlareSolverr_ API URL |
 
 # Input
 
@@ -37,7 +39,7 @@ Context menu integration is supported on _Linux_ and _Windows_.
 
 Root permission is required for writing to `/usr/share/applications`.
 
-![](https://github.com/Decimation/SmartImage/blob/v3/Examples/Rdx%20context%20menu.png)
+![](https://github.com/Decimation/SmartImage/blob/v4/Examples/Rdx%20context%20menu.png)
 
 ### Windows
 
