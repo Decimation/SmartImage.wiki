@@ -73,4 +73,4 @@ $cx2|.\SmartImage.exe --read-cookies -p Auto -e Artwork,Yandex
 
 ### About
 
-**Last updated:** `2024-05-22 v1.0.5`
+**Last updated:** `2024-11-05 v1.0.7`
