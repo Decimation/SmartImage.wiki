@@ -44,4 +44,4 @@
 
 ### About
 
-**Last updated:** `2024-11-05 v4.0.7 (GUI)`
+**Last updated:** `2024-11-05 v4.0.6 (GUI)`
