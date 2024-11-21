@@ -42,6 +42,9 @@
 
 **SmartImage** is compatible with **ShareX** actions.
 
+![](https://github.com/Decimation/SmartImage/blob/v4/Examples/ShareX.png?raw=true)
+
+
 ### About
 
-**Last updated:** `2024-11-05 v4.0.6 (GUI)`
+**Last updated:** `2024-11-21 v4.0.6 (GUI)`
