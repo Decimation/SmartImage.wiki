@@ -14,8 +14,8 @@
 ## Rdx
 - [Usage](https://github.com/Decimation/SmartImage/wiki/(Rdx)-Usage)
   -  [Input](https://github.com/Decimation/SmartImage/wiki/(Rdx)-Usage#input)
-  -  [Integration](https://github.com/Decimation/SmartImage/wiki/(Rdx)-Usage#integration)
   -  [Examples](https://github.com/Decimation/SmartImage/wiki/(Rdx)-Usage#examples)
+- [Integration](https://github.com/Decimation/SmartImage/wiki/(Rdx)-Integration)
 - [Server](https://github.com/Decimation/SmartImage/wiki/(Rdx)-Server)
 
 ***
