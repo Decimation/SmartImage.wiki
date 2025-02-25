@@ -27,6 +27,7 @@
 Input can either be a direct image URI or a file path. Standard input piping is also supported, in which case 
 the input can either be a file path or binary image data.
 
+
 # Integration
 
 ## Context menu
