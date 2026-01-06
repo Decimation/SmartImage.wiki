@@ -25,15 +25,24 @@
 # Input
 
 Input can either be a direct image URI or a file path. Standard input piping is also supported, in which case 
-the input can either be a file path or binary image data.
+the input can either be a file path or binary image data. Parameters are semi-commutative.
 
 # Examples
 
-1. Search by direct image URI, write results to `output.csv`
+## Common Usage
+
+- Search by direct image URI, write results to `output.csv`
 
 `./SmartImage "https://i.redd.it/xixxli0axz7b1.jpg" -o output.csv`
 
-2. *(Linux)* Store file path in shell variable `cx1` which is piped to **SmartImage**; reads cookies, priority engines is set to
+- Search by file, use `All` search engines with `Auto` priority engine, display interactive results, read cookies from browser
+
+`.\SmartImage -e All -p Auto 'Valerie XMAS 1-3.png' --interactive --read-cookies`
+
+
+## Advanced Usage
+
+- *(Linux)* Store file path in shell variable `cx1` which is piped to **SmartImage**; reads cookies, priority engines is set to
 `Auto`, search engines are `Artwork` and `Yandex`.
 
 ```bash
@@ -41,7 +50,7 @@ cx1="/home/neorenegade/1654086015521.png"
 neorenegade@localhost:/mnt/c/Users/Deci/$ echo -nE $cx1 | ./SmartImage --read-cookies -p Auto -e Artwork,Yandex
 ```
 
-3. *(Windows)* Read image bytes into variable `$cx2` which is piped to **SmartImage**; reads cookies, priority engines is set to
+- *(Windows)* Read image bytes into variable `$cx2` which is piped to **SmartImage**; reads cookies, priority engines is set to
 `Auto`, search engines are `Artwork` and `Yandex`.
 
 ```pwsh
@@ -51,4 +60,4 @@ $cx2|.\SmartImage.exe --read-cookies -p Auto -e Artwork,Yandex
 
 ### About
 
-**Last updated:** `2024-11-05 v1.0.7`
+**Last updated:** `2026-01-05 v1.0.7`
