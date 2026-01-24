@@ -1,3 +1,5 @@
+# DEPRECATED AS OF 1.2.0
+
 # Server
 
 **SmartImage** can host a listen server using the `server` command.
