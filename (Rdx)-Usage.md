@@ -18,8 +18,8 @@
 | `-o`, `--output-file` | `<filename>` | Output file format |
 | `-d`, `--output-delim` | `<delimiter>`  | Output file delimiter |
 | `--output-fields` | `<fields...>`: `None`, `Name`, `Url`, `Similarity`, `Artist`, `Site` | Output fields (comma-delimited) |
-| `-x`, `--cmd-exe` | `<path>` | Command/executable to invoke upon completion |
-| `-c`, `--cmd-args` | `<args>` | Arguments to pass to command |
+| `--cmd-exe` | `<path>` | Command/executable to invoke upon completion |
+| `--cmd-args` | `<args>` | Arguments to pass to command |
 | `--interactive` |  | Interactive results |
 | `--clipboard` |  | Read query from clipboard (Windows only); input should be an empty string |
 
