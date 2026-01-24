@@ -10,7 +10,7 @@
 | `-v`, `--version` | | Display version info |
 | `-e`, `--search-engines` | `<engines...>` | Search engines (comma-delimited) |
 | `-p`, `--priority-engines` | `<engines...>` | Priority engines (comma-delimited) |
-| `--read-cookies` |  | Reads browser cookies for more reliable search results (Firefox only) (Windows only) |
+| `--read-cookies` |  | Reads browser cookies for more reliable search results _(Firefox only)_ _(Windows only)_ |
 | `--flaresolverr` | | Use _FlareSolverr_ |
 | `--flaresolverr-api` | | _FlareSolverr_ API URL |
 | `--keep-open` | | Waits for input before terminating |
@@ -21,7 +21,7 @@
 | `--cmd-exe` | `<path>` | Command/executable to invoke upon completion |
 | `--cmd-args` | `<args>` | Arguments to pass to command |
 | `--interactive` |  | Interactive results |
-| `--clipboard` |  | Read query from clipboard (Windows only); input should be an empty string |
+| `--clipboard` |  | Read query from clipboard _(Windows only)_; input should be an empty string |
 
 # Input
 
@@ -40,6 +40,9 @@ the input can either be a file path or binary image data. Parameters are semi-co
 
 `.\SmartImage -e All -p Auto 'Valerie XMAS 1-3.png' --interactive --read-cookies`
 
+- Search by clipboard, use `Artwork` search engines with `Auto` priority engine. `''` is passed as a dummy query.
+
+`SmartImage.exe '' --clipboard -e Artwork -p Auto`
 
 ## Advanced Usage
 
