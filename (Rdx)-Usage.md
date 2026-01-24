@@ -10,17 +10,18 @@
 | `-v`, `--version` | | Display version info |
 | `-e`, `--search-engines` | `<engines...>` | Search engines (comma-delimited) |
 | `-p`, `--priority-engines` | `<engines...>` | Priority engines (comma-delimited) |
-| `--read-cookies` |  | Reads browser cookies for more reliable search results (Firefox only) |
-| `--live` |  | Displays results in real-time as a table |
+| `--read-cookies` |  | Reads browser cookies for more reliable search results (Firefox only) (Windows only) |
+| `--flaresolverr` | | Use _FlareSolverr_ |
+| `--flaresolverr-api` | | _FlareSolverr_ API URL |
+| `--keep-open` | | Waits for input before terminating |
 | `-f`, `--output-format` | `<format>`: `None`, `Delimited` | Output file format (comma-delimited) |
 | `-o`, `--output-file` | `<filename>` | Output file format |
 | `-d`, `--output-delim` | `<delimiter>`  | Output file delimiter |
 | `--output-fields` | `<fields...>`: `None`, `Name`, `Url`, `Similarity`, `Artist`, `Site` | Output fields (comma-delimited) |
-| `-x`, `--command-exe` | `<path>` | Command/executable to invoke upon completion |
-| `-c`, `--command-args` | `<args>` | Arguments to pass to command |
-| `--keep-open` | | Ask confirmation before exiting |
-| `--flaresolverr` | | Use _FlareSolverr_ |
-| `--flaresolverr-api` | | _FlareSolverr_ API URL |
+| `-x`, `--cmd-exe` | `<path>` | Command/executable to invoke upon completion |
+| `-c`, `--cmd-args` | `<args>` | Arguments to pass to command |
+| `--interactive` |  | Interactive results |
+| `--clipboard` |  | Read query from clipboard (Windows only); input should be an empty string |
 
 # Input
 
@@ -60,4 +61,4 @@ $cx2|.\SmartImage.exe --read-cookies -p Auto -e Artwork,Yandex
 
 ### About
 
-**Last updated:** `2026-01-05 v1.0.7`
+**Last updated:** `2026-01-24 v1.2.0`
