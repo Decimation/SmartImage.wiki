@@ -10,6 +10,7 @@
 | `-v`, `--version` | | Display version info |
 | `-e`, `--search-engines` | `<engines...>` | Search engines (comma-delimited) |
 | `-p`, `--priority-engines` | `<engines...>` | Priority engines (comma-delimited) |
+| `-u`, `--upload-engine` | `<engine>` | Upload engine |
 | `--read-cookies` |  | Reads browser cookies for more reliable search results _(Firefox only)_ _(Windows only)_ |
 | `--flaresolverr` | | Use _FlareSolverr_ |
 | `--flaresolverr-api` | | _FlareSolverr_ API URL |
@@ -21,7 +22,6 @@
 | `--cmd-exe` | `<path>` | Command/executable to invoke upon completion |
 | `--cmd-args` | `<args>` | Arguments to pass to command |
 | `--interactive` |  | Interactive results |
-| `--clipboard` |  | Read query from clipboard _(Windows only)_; input should be an empty string |
 
 # Input
 
@@ -64,4 +64,4 @@ $cx2|.\SmartImage.exe --read-cookies -p Auto -e Artwork,Yandex
 
 ### About
 
-**Last updated:** `2026-01-24 v1.2.0`
+**Last updated:** `2026-03-07 v1.2.1`
